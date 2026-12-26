@@ -2,9 +2,7 @@
 
 This light theme pairs the Evergreen Light palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Silver Fir, Fiddlehead, Hermitage, High Pasture](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Silver Fir, Fiddlehead, Hermitage, High Pasture](screenshots/gallery.webp)
 
 ## Install
 
